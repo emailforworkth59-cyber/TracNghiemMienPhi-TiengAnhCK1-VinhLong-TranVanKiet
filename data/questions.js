@@ -691,49 +691,7 @@ window.questions = [
     answer: 0,
     explanation: "Đáp án A. Cấu trúc so sánh hơn lặp lại với tính từ dài.",
   },
-
-  // --- SENTENCE ARRANGEMENT ---
-  {
-    type: "mcq",
-    q: "Arrangement Q1: Arrange to make a conversation. a. Lan: That sounds useful. What kind of activities? b. Nam: Our class is planning a project about green living. c. Lan: I’d love to join. When will it start? d. Nam: We will begin next Monday... e. Nam: Great! I’ll send you the details...",
-    options: ["A. b-a-d-c-e", "B. a-b-c-d-e", "C. b-d-a-e-c", "D. d-b-a-c-e"],
-    answer: 0,
-    explanation:
-      "Đáp án A. Trình tự hợp lý: Giới thiệu dự án -> Hỏi chi tiết -> Trả lời -> Hỏi thời gian -> Kết thúc.",
-  },
-  {
-    type: "mcq",
-    q: "Arrangement Q2: Arrange to make an email. a. I hope you can visit Vietnam... b. Hi Alex, I’m writing to tell you about... c. The festival also includes... d. It is held every spring... e. Best wishes, Minh",
-    options: ["A. b-d-c-a-e", "B. d-b-a-c-e", "C. b-c-d-e-a", "D. c-b-a-d-e"],
-    answer: 0,
-    explanation:
-      "Đáp án A. Chào hỏi -> Giới thiệu thời gian -> Hoạt động -> Lời mời -> Ký tên.",
-  },
-  {
-    type: "mcq",
-    q: "Arrangement Q3: Arrange to make a coherent paragraph. a. As a result, residents can enjoy cleaner air... b. Planting trees is one practical way... c. Trees provide shade... d. Therefore, local authorities... should work together... e. This is especially important in cities...",
-    options: ["A. b-c-e-a-d", "B. c-b-a-e-d", "C. b-e-d-c-a", "D. e-b-c-d-a"],
-    answer: 0,
-    explanation:
-      "Đáp án A. Câu chủ đề -> Lợi ích -> Tầm quan trọng -> Kết quả -> Kết luận/Kêu gọi.",
-  },
-  {
-    type: "mcq",
-    q: "Arrangement Q4: Arrange to make a conversation. a. Mai: I’m sorry to hear that... b. Tom: Excuse me, I want to complain... c. Staff: I’m sorry about that... d. Tom: Yes, but the buses are often late... e. Staff: Could you tell me what the problem is?",
-    options: ["A. b-e-d-a-c", "B. e-b-a-d-c", "C. b-d-e-c-a", "D. d-b-e-a-c"],
-    answer: 0,
-    explanation:
-      "Đáp án A. Phàn nàn -> Hỏi chi tiết -> Giải thích vấn đề -> Đồng cảm -> Xử lý.",
-  },
-  {
-    type: "mcq",
-    q: "Arrangement Q5: Arrange to make a biography paragraph. a. Later, she became known for... b. She was born in a small town... c. Her achievements inspired... d. After graduating... she worked... e. Her life is a powerful example...",
-    options: ["A. b-d-a-c-e", "B. d-b-c-a-e", "C. b-a-d-e-c", "D. a-b-d-c-e"],
-    answer: 0,
-    explanation:
-      "Đáp án A. Sinh ra -> Tốt nghiệp/Làm việc -> Thành công -> Truyền cảm hứng -> Đánh giá chung.",
-  },
-
+  { type: "mcq", q: "Arrangement Q1: Arrange the sentences to make a conversation.<br />a. Lan: That sounds useful. What kind of activities will you organise?<br />b. Nam: Our class is planning a project about green living.<br />c. Lan: I’d love to join. When will it start?<br />d. Nam: We will begin next Monday by collecting recyclable paper.<br />e. Nam: Great! I’ll send you the details this afternoon.", options: [ "A. b-a-d-c-e", "B. a-b-c-d-e", "C. b-d-a-e-c", "D. d-b-a-c-e" ], answer: 0, explanation: "Đáp án A. Trình tự hợp lý: Nam giới thiệu dự án (b) -&gt; Lan hỏi loại hoạt động (a) -&gt; Nam trả lời cách bắt đầu (d) -&gt; Lan muốn tham gia và hỏi thời gian (c) -&gt; Nam chốt gửi thông tin chi tiết (e)." }, { type: "mcq", q: "Arrangement Q2: Arrange the sentences to make an email.<br />a. I hope you can visit Vietnam one day and experience these traditions yourself.<br />b. Hi Alex, I’m writing to tell you about a cultural festival in my town.<br />c. The festival also includes traditional music, food and folk games.<br />d. It is held every spring to celebrate our local history and community spirit.<br />e. Best wishes, Minh", options: [ "A. b-d-c-a-e", "B. d-b-a-c-e", "C. b-c-d-e-a", "D. c-b-a-d-e" ], answer: 0, explanation: "Đáp án A. Trình tự hợp lý: Lời chào và lý do viết email (b) -&gt; Thời gian và mục đích lễ hội (d) -&gt; Các hoạt động trong lễ hội (c) -&gt; Lời chúc/mong muốn (a) -&gt; Lời chào kết thúc (e)." }, { type: "mcq", q: "Arrangement Q3: Arrange the sentences to make a coherent paragraph.<br />a. As a result, residents can enjoy cleaner air and healthier surroundings.<br />b. Planting trees is one practical way to improve urban environments.<br />c. Trees provide shade, absorb carbon dioxide and reduce heat in busy streets.<br />d. Therefore, local authorities and citizens should work together to create more green spaces.<br />e. This is especially important in cities where buildings and roads are expanding.", options: [ "A. b-c-e-a-d", "B. c-b-a-e-d", "C. b-e-d-c-a", "D. e-b-c-d-a" ], answer: 0, explanation: "Đáp án A. Trình tự hợp lý: Giới thiệu giải pháp trồng cây (b) -&gt; Tác dụng trực tiếp của cây xanh (c) -&gt; Tầm quan trọng trong đô thị hóa (e) -&gt; Kết quả mang lại không khí sạch hơn (a) -&gt; Lời kêu gọi phối hợp hành động (d)." }, { type: "mcq", q: "Arrangement Q4: Arrange the sentences to make a conversation.<br />a. Mai: I’m sorry to hear that. Have you tried contacting the bus company?<br />b. Tom: Excuse me, I want to complain about the bus service in our area.<br />c. Staff: I’m sorry about that. I’ll report the problem to the manager.<br />d. Tom: Yes, but the buses are often late during rush hour.<br />e. Staff: Could you tell me what the problem is?", options: [ "A. b-e-d-a-c", "B. e-b-a-d-c", "C. b-d-e-c-a", "D. d-b-e-a-c" ], answer: 0, explanation: "Đáp án A. Trình tự hợp lý: Tom mở đầu phàn nàn dịch vụ (b) -&gt; Nhân viên hỏi nội dung vấn đề (e) -&gt; Tom nêu tình trạng trễ chuyến (d) -&gt; Mai hỏi đã liên hệ công ty chưa (a) -&gt; Nhân viên xin lỗi và ghi nhận báo quản lý (c)." }, { type: "mcq", q: "Arrangement Q5: Arrange the sentences to make a biography paragraph.<br />a. Later, she became known for her dedication to education and public health.<br />b. She was born in a small town and showed a strong interest in science as a child.<br />c. Her achievements inspired many young people to pursue their dreams.<br />d. After graduating from university, she worked in several rural hospitals.<br />e. Her life is a powerful example of courage and service to the community.", options: [ "A. b-d-a-c-e", "B. d-b-c-a-e", "C. b-a-d-e-c", "D. a-b-d-c-e" ], answer: 0, explanation: "Đáp án A. Trình tự hợp lý: Nơi sinh và sở thích lúc nhỏ (b) -&gt; Tốt nghiệp đại học và làm việc ở nông thôn (d) -&gt; Cống hiến sau đó cho giáo dục và y tế (a) -&gt; Thành tựu truyền cảm hứng (c) -&gt; Kết luận ý nghĩa cuộc đời (e)." },
   // --- CLOZE TESTS (READING TYPE) ---
   {
     type: "reading",
